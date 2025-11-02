@@ -1,0 +1,9 @@
+<html>
+  <body>
+    <h1>Welcome!</h1>
+
+    <p>Enjoy the data.</p>
+      <a href="browse.html">click here</a>
+      <a href="hi.html">Want to be welcomed even more?</a>
+  </body>
+</html>

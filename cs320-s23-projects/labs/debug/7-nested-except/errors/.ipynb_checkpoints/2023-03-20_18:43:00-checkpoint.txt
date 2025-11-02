@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "/home/damionhuppert/CS320/Projects/cs320-s23-projects/labs/debug/7-nested-except/divide.py", line 30, in main
+    val1, val2 = variables[var1.upper()], variables[var2.upper()]
+KeyError: 'Y'
